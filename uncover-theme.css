@@ -259,3 +259,10 @@ body:has(img[src*="internal_education"]) .section img[src*="academy_books"]{filt
 
 /* Forum: last photo in colour */
 .section img[src*="forum_presentation"]{filter:saturate(.9) contrast(1.02)!important}
+
+/* phones: swipe rows snapped their first card flush to the screen edge — keep the page margin */
+@media (max-width:768px){
+  .features-grid,.cards-grid,.progressive-photo-grid,.fitting-lens-photos,.distortion-photos-exp{scroll-padding-inline:var(--u-g)}
+  /* "더 보기" on its own line, never beside a button */
+  .u-more{display:flex;width:max-content;margin-bottom:14px}
+}
