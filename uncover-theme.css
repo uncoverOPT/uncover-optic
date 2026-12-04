@@ -266,3 +266,10 @@ body:has(img[src*="internal_education"]) .section img[src*="academy_books"]{filt
   /* "더 보기" on its own line, never beside a button */
   .u-more{display:flex;width:max-content;margin-bottom:14px}
 }
+
+/* phones: footer centred (matches the homepage) */
+@media (max-width:768px){
+  .footer,.footer-section{text-align:center}
+  .footer-content{justify-items:center}
+  .social-links{justify-content:center}
+}
