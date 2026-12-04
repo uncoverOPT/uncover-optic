@@ -21,6 +21,31 @@
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />    
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css?v=20260424">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="uncover-theme.css">
+    <style>
+      .brand-intro{max-width:40em;margin:0 auto;text-align:center}
+      .brand-group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:clamp(20px,4vw,64px);padding:36px 0;border-top:1px solid var(--border)}
+      .brand-group:last-child{border-bottom:1px solid var(--border)}
+      .brand-label h3{font-size:21px;margin:0 0 6px}
+      .brand-label span{font-size:11.5px;font-weight:500;letter-spacing:.14em;color:var(--text-light);text-transform:uppercase}
+      .brand-list{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0;margin:0;padding:0}
+      .brand-list li{font-family:var(--font-heading);font-size:17px;letter-spacing:-.01em;color:var(--text-primary);padding:14px 12px 14px 0;border-bottom:1px solid var(--border);transition:color .3s,padding .4s}
+      .brand-list li:hover{color:var(--primary-teal);padding-left:6px}
+      .partner-rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--border)}
+      .partner-rows>div{padding:30px clamp(16px,2.4vw,32px) 26px}
+      .partner-rows>div+div{border-left:1px solid var(--border)}
+      .partner-rows h4{font-family:var(--font-body);font-size:11.5px;font-weight:500;letter-spacing:.14em;color:var(--text-light);margin:0 0 10px}
+      .partner-rows p{font-family:var(--font-heading);font-size:19px;color:var(--text-primary);margin:0;line-height:1.6}
+      @media (max-width:768px){
+        .brand-group{grid-template-columns:1fr;gap:14px;padding:28px 0}
+        .brand-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+        .brand-list li{font-size:15.5px;padding:11px 8px 11px 0}
+        .partner-rows{grid-template-columns:1fr}
+        .partner-rows>div+div{border-left:0;border-top:1px solid var(--border)}
+        .partner-rows>div{padding:22px 2px}
+      }
+    </style>
     <!-- Open Graph / KakaoTalk -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://uncoveroptic.kr/about.html">
@@ -198,6 +223,9 @@
                     <p>
                         고객님이 어느 안경사를 만나시든, 언커버만의 브리핑 검안, 체험 시스템, 피팅 철학을 경험하실 수 있습니다.
                     </p>
+                    <p>
+                        언커버는 동네 아이들이 잘 볼 수 있도록, 지역아동센터 아이들의 안경을 함께 맞추고 있습니다.
+                    </p>
                 </div>
                 <div class="content-image">
                     <img src="images/staff_study.jpg" alt="내부 교육 모습">
@@ -206,7 +234,67 @@
         </div>
     </section>
 
-    <!-- CTA -->
+    <!-- 협력 브랜드 및 파트너십 -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <p style="margin-bottom:14px">PARTNERS</p>
+                <h2>협력 브랜드 및 파트너십</h2>
+                <p>직접 써보고 비교할 수 있도록, 검증된 브랜드와 렌즈를 갖추었습니다.</p>
+            </div>
+            <div class="section-title" style="margin-top:56px">
+                <h2 style="font-size:clamp(21px,2vw,28px)">주요 취급 브랜드</h2>
+                <p>EYEWEAR BRANDS</p>
+            </div>
+            <div class="brand-group">
+                <div class="brand-label"><h3>국내브랜드</h3><span>Korea</span></div>
+                <ul class="brand-list"><li>바이코즈</li><li>매그엔드로우</li><li>스테판크리스티앙</li><li>모브아이웨어</li><li>크루세이드</li><li>빈센트</li><li>알텐더</li><li>토마토안경</li></ul>
+            </div>
+            <div class="brand-group">
+                <div class="brand-label"><h3>해외브랜드</h3><span>International</span></div>
+                <ul class="brand-list"><li>스틸브라운</li><li>레보선글라스</li><li>타르트옵티컬</li><li>티타노스</li><li>와우</li><li>가메만넨</li><li>실루엣</li><li>수작전</li><li>비제이클래식</li><li>마뮤즈</li><li>H.fusion</li><li>셀렉타</li><li>빠세빠세</li><li>아메리칸옵티컬</li><li>아이씨베를린</li></ul>
+            </div>
+            <div class="brand-group">
+                <div class="brand-label"><h3>방풍안경</h3><span>Windproof</span></div>
+                <ul class="brand-list"><li>아이큐어</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 렌즈 제조사 파트너십 -->
+    <section class="section content-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>렌즈 제조사 파트너십</h2>
+                <p>LENS PARTNERS</p>
+            </div>
+            <div class="brand-group">
+                <div class="brand-label"><h3>안경렌즈</h3><span>Spectacle lenses</span></div>
+                <ul class="brand-list"><li>니콘</li><li>바리락스</li><li>자이스</li><li>펜탁스</li><li>호야</li><li>세이코</li><li>토카이</li></ul>
+            </div>
+            <div class="brand-group">
+                <div class="brand-label"><h3>근시억제안경렌즈</h3><span>Myopia control</span></div>
+                <ul class="brand-list"><li>에실로 스텔리스트</li><li>호야 마이오스마트</li></ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 기타 협력 관계 -->
+    <section class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2>기타 협력 관계</h2>
+                <p>OTHER PARTNERS</p>
+            </div>
+            <div class="partner-rows">
+                <div><h4>자석클립</h4><p>세븐클리어</p></div>
+                <div><h4>스포츠고글</h4><p>맥스트리머</p></div>
+                <div><h4>색약안경렌즈</h4><p>스페셜샤인, 크로마젠</p></div>
+            </div>
+        </div>
+    </section>
+
+        <!-- CTA -->
     <section class="cta-section section">
         <div class="container">
             <h2>기준을 만드는 안경원,<br>언커버를 직접 경험하세요</h2>
@@ -243,10 +331,7 @@
                     <div class="social-links">
                         <!-- 네이버 블로그 -->
                         <a href="https://blog.naver.com/uncover_ver2/" target="_blank" title="블로그">
-                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect width="24" height="24" rx="5" fill="#03C75A"/>
-                                <path d="M7 7h3.5l2.5 4 2.5-4H19v10h-3v-5.5L13.5 15h-1L10 11.5V17H7V7z" fill="white"/>
-                            </svg>
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="5" fill="#03C75A"/><g transform="translate(6.5 6.5) scale(.4583)" fill="#fff"><path d="M16.273 12.845L7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727z"/></g></svg>
                         </a>
                         <!-- 인스타그램 -->
                         <a href="https://www.instagram.com/uncover_optical/" target="_blank" title="인스타그램">
@@ -307,7 +392,7 @@
                     <span class="channel-tooltip">유튜브</span>
                 </a>
                 <a href="https://blog.naver.com/uncover_ver2/" target="_blank" class="channel-link">
-                    <svg viewBox="0 0 24 24" fill="#03C75A"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm1 13H9v-2h4v-2H9v-2h4V9l4 3-4 3z"/></svg>
+                    <svg viewBox="0 0 24 24" fill="#03C75A"><g transform="translate(4.6 4.6) scale(.6167)"><path d="M16.273 12.845L7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727z"/></g></svg>
                     <span class="channel-tooltip">블로그</span>
                 </a>
             </div>
@@ -379,5 +464,6 @@
         document.addEventListener('mouseup',   () => { outer.classList.remove('clicked'); logo.classList.remove('clicked'); });
     })();
     </script>
+<script src="uncover-theme.js"></script>
 </body>
 </html>
