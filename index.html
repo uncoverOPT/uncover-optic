@@ -435,6 +435,8 @@ a:hover .ph img,.ph:hover img{transform:scale(1.035)}
   .head nav.left a:not(.keep),.head nav.right a:not(.book),.head nav .has-sub{display:none}
   .menu-btn{display:block}
   .drawer{display:block;position:fixed;inset:0;top:0;z-index:15;background:#fff;padding:140px var(--g) 40px;transform:translateY(-100%);transition:transform .6s var(--ease)}
+  .drawer{overflow-y:auto;visibility:hidden;transition:transform .6s var(--ease),visibility 0s linear .6s}
+  .open .drawer{visibility:visible;transition:transform .6s var(--ease),visibility 0s}
   .open .drawer{transform:none}
   .drawer a{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--serif);font-size:28px;padding:14px 0;border-bottom:1px solid var(--line)}
   .drawer a span{font-family:var(--sans)}
@@ -449,7 +451,7 @@ a:hover .ph img,.ph:hover img{transform:scale(1.035)}
   .prog-txt{padding:36px 2px 0}
   .steps{grid-template-columns:1fr}
   .dock{top:62%}
-  .book{padding:8px 11px;font-size:11px}
+  .book{padding:8px 11px;font-size:11px;white-space:nowrap}
   .hero,.split,.visit,.film,.glass-cap{grid-template-columns:1fr}
   .glass-cap{gap:10px}
   .glass-cap p{justify-self:start}
@@ -472,7 +474,8 @@ a:hover .ph img,.ph:hover img{transform:scale(1.035)}
   .band-cap p{justify-self:start}
   .visit dl{grid-template-columns:90px 1fr}
   .logo{font-size:18px}
-  .bar span{display:none}
+  .bar{font-size:11.5px;letter-spacing:-.01em;padding:9px 12px;white-space:nowrap}
+  .bar a{margin-left:6px}
 }
 /* ---------- phone tidy-up (design only: nothing removed) ---------- */
 .more-btn{display:none}
@@ -492,6 +495,7 @@ a:hover .ph img,.ph:hover img{transform:scale(1.035)}
   .pillars,.gal{display:flex;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1*var(--g));padding:0 var(--g) 6px;scrollbar-width:none;border-top:0}
   .pillars::-webkit-scrollbar,.gal::-webkit-scrollbar{display:none}
   .pillar,.gal>a{flex:0 0 82%;scroll-snap-align:start}
+  .gal{margin:0}
   .pillar{border:1px solid var(--line)!important;padding:26px 18px 22px}
   .pillar h3{font-size:19px}
   .pillar p{font-size:14px}
@@ -530,6 +534,7 @@ a:hover .ph img,.ph:hover img{transform:scale(1.035)}
   .prog>.ph{order:2;margin:24px 0 4px}
   .prog-txt>.caps{margin-top:0}
 }
+@media (max-width:359px){.bar{font-size:10.5px;letter-spacing:-.02em;padding:9px 8px}.book{padding:7px 8px!important;font-size:10.5px!important}.logo{font-size:16px!important;letter-spacing:.26em!important}}
 @media (prefers-reduced-motion:reduce){
   .ls-spin{opacity:1}
   .js .fade,.js .hero .ph,.js .hero .ph img{opacity:1;transform:none;clip-path:none;transition:none}
